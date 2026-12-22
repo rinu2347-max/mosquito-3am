@@ -1,14 +1,14 @@
 [![make.fun](https://make.fun/badge/u-jackxyz72-the-mosquito-that-found-you-at-3-a-m-one-9beb0c46.svg)](https://make.fun/bounty/u-jackxyz72-the-mosquito-that-found-you-at-3-a-m-one-9beb0c46)
-[![rank](https://make.fun/badge/u-jackxyz72-the-mosquito-that-found-you-at-3-a-m-one-9beb0c46/rank.svg)](https://make.fun/bounty/u-jackxyz72-the-mosquito-that-found-you-at-3-a-m-one-9beb0c46)
-[![reward](https://make.fun/badge/u-jackxyz72-the-mosquito-that-found-you-at-3-a-m-one-9beb0c46/reward.svg)](https://make.fun/bounty/u-jackxyz72-the-mosquito-that-found-you-at-3-a-m-one-9beb0c46)
+[![rank](https://make.fun/badge/u-jackxyz72-the-mosquito-that-found-you-at-3-a-m-one-9beb0c46/rinu2347-max/mosquito-3am/rank.svg)](https://make.fun/bounty/u-jackxyz72-the-mosquito-that-found-you-at-3-a-m-one-9beb0c46/leaderboard)
+[![reward](https://make.fun/badge/u-jackxyz72-the-mosquito-that-found-you-at-3-a-m-one-9beb0c46/rinu2347-max/mosquito-3am/reward.svg)](https://make.fun/bounty/u-jackxyz72-the-mosquito-that-found-you-at-3-a-m-one-9beb0c46)
 
 # The Mosquito That Found You at 3 A.M.: One Line
 
-> 3:03 a.m.: I breached your pillow fort; that bare ankle outside the blanket? Five-star buffet.
+> 3:03 a.m. — your pillow fort fell, your blanket betrayed that bare ankle: five-star buffet.
 
-One smug line from the mosquito's point of view, naming the time (3:03 a.m.), the bedroom defences it slipped past (the pillow fort and the blanket), and the bite spot (the bare ankle left outside). The review lands last, as it should.
+One smug line from the mosquito's point of view, naming the time (3:03 a.m.), the bedroom defences that failed (the pillow fort and the blanket), and the bite spot (the bare ankle the blanket betrayed). The review lands last, as it should.
 
-Character count: 94 / 100.
+Character count: 91 / 100.
 
 ## Run
 
