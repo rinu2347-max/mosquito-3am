@@ -4,11 +4,11 @@
 
 # The Mosquito That Found You at 3 A.M.: One Line
 
-> 3:03 a.m. — your pillow fort fell, your blanket betrayed that bare ankle: five-star buffet.
+> 3:03 a.m. in your bedroom: I slipped past the blanket, bit your bare ankle. Five stars.
 
-One smug line from the mosquito's point of view, naming the time (3:03 a.m.), the bedroom defences that failed (the pillow fort and the blanket), and the bite spot (the bare ankle the blanket betrayed). The review lands last, as it should.
+One smug line in the mosquito's own voice ("I slipped past..."), naming the time (3:03 a.m.), the place explicitly (your bedroom), the defence it beat (the blanket), and the bite spot (your bare ankle). The five-star review lands last, as it should.
 
-Character count: 91 / 100.
+Character count: 87 / 100.
 
 ## Run
 
